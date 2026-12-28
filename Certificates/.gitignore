@@ -1,0 +1,6 @@
+# The files of the release (RELEASE.sha256), which are too large for the repository.
+/ExceptionalSearch-*.tar.xz
+/MoreTrees-*.tar.xz
+/Search-*.tar.xz
+/SmallTrees-*.tar.xz
+/Trees-*.tar.xz
